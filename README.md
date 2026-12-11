@@ -183,13 +183,14 @@ znaną z systemu Windows.
 - Frontend: Vue.js 3 with class validator library -> zmienione
 - Backend: NestJS
 - Język programowania: TypeScript
-- Biblioteka komponentów klasowych: vue-facing-decorator
+- Biblioteka komponentów klasowych: vue-facing-decorator, vuetify
 - Komunikacja: REST API
 - Baza danych: PostgreSQL
 - Dostęp do danych: Drizzle ORM
 - Zasady programowania: SOLID
 - Testowanie: testy jednostkowe Vitest – frontend, Jest – backend
 - Modelowanie: diagram klas UML - Draw.io
+- Walidacja: ZOD
 - Algorytmy:
     * Losowanie bez powtórzeń – losowe rozmieszczanie min
       na planszy bez powielania ich pozycji.
