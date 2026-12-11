@@ -186,7 +186,7 @@ znaną z systemu Windows.
 - Biblioteka komponentów klasowych: vue-facing-decorator
 - Komunikacja: REST API
 - Baza danych: PostgreSQL
-- Dostęp do danych: TypeORM
+- Dostęp do danych: Drizzle ORM
 - Zasady programowania: SOLID
 - Testowanie: testy jednostkowe Vitest – frontend, Jest – backend
 - Modelowanie: diagram klas UML - Draw.io
