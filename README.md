@@ -74,7 +74,7 @@ game known from the Windows operating system.
 
 ## 3. Technical Requirements
 
-- Frontend: Vue.js 3
+- Frontend: Vue.js 3 with class validator library
 - Backend: NestJS
 - Programming language: TypeScript
 - Class-based component library: vue-facing-decorator
@@ -180,7 +180,7 @@ znaną z systemu Windows.
 
 ## 3. Wymagania techniczne
 
-- Frontend: Vue.js 3
+- Frontend: Vue.js 3 with class validator library -> zmienione
 - Backend: NestJS
 - Język programowania: TypeScript
 - Biblioteka komponentów klasowych: vue-facing-decorator
