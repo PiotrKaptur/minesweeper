@@ -78,26 +78,30 @@ game known from the Windows operating system.
 - Backend: NestJS
 - Programming language: TypeScript
 - Class-based component library: vue-facing-decorator
+- UI component library: Vuetify
 - Communication: REST API
 - Database: PostgreSQL
-- Data access: TypeORM
+- Data access: Drizzle ORM
+- Validation: Zod
 - Programming principles: SOLID
-- Testing: Unit tests – Vitest (frontend), Jest (backend)
-- Modeling: UML class diagram – Draw.io
+- Code linting: Oxlint
+- Code formatting: Oxfmt
+- Testing:
+  - Frontend unit and component tests: Vitest
+  - Backend unit tests: Jest
+  - Integration tests
+  - End-to-End (E2E) tests
+  - Regression tests
+- Modeling: UML class diagram and Entity Relationship Diagram (ERD) – Draw.io
+- Containerization: Docker, Docker Compose
+- CI/CD: GitHub Actions
 - Algorithms:
-    * Random sampling without replacement – randomly
-      placing mines on the board without duplicating
-      their positions.
-    * Two-dimensional array traversal (2D) – game board
-      processing and analysis.
-    * Neighbor detection – identifying up to eight
-      adjacent cells and counting neighboring mines.
-    * Flood Fill – automatically revealing empty areas
-      of the board and their bordering numbered cells.
-    * BFS (Breadth-First Search) – iterative implementation
-      of the Flood Fill algorithm using a queue.
-    * Game termination checks – detecting victory
-      or defeat conditions.
+  - Random sampling without replacement – randomly placing mines on the board without duplicating their positions.
+  - Two-dimensional array traversal (2D) – game board processing and analysis.
+  - Neighbor detection – identifying up to eight adjacent cells and counting neighboring mines.
+  - Flood Fill – automatically revealing empty areas of the board and their bordering numbered cells.
+  - BFS (Breadth-First Search) – iterative implementation of the Flood Fill algorithm using a queue.
+  - Game termination checks – detecting victory or defeat conditions.
 - Version control: Git
 - Project management: GitHub Projects
 
