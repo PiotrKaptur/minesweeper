@@ -180,31 +180,34 @@ znaną z systemu Windows.
 
 ## 3. Wymagania techniczne
 
-- Frontend: Vue.js 3 with class validator library -> zmienione
+- Frontend: Vue.js 3 with class validator library
 - Backend: NestJS
 - Język programowania: TypeScript
-- Biblioteka komponentów klasowych: vue-facing-decorator, vuetify
+- Biblioteka komponentów klasowych: vue-facing-decorator
+- Biblioteka komponentów interfejsu użytkownika: Vuetify
 - Komunikacja: REST API
 - Baza danych: PostgreSQL
 - Dostęp do danych: Drizzle ORM
+- Walidacja: Zod
 - Zasady programowania: SOLID
-- Testowanie: testy jednostkowe Vitest – frontend, Jest – backend
-- Modelowanie: diagram klas UML - Draw.io
-- Walidacja: ZOD
+- Analiza jakości kodu: Oxlint
+- Formatowanie kodu: Oxfmt
+- Testowanie:
+  - Testy jednostkowe i komponentowe frontendu: Vitest
+  - Testy jednostkowe backendu: Jest
+  - Testy integracyjne
+  - Testy End-to-End (E2E)
+  - Testy regresji
+- Modelowanie: diagram klas UML oraz diagram ERD – Draw.io
+- Konteneryzacja: Docker, Docker Compose
+- CI/CD: GitHub Actions
 - Algorytmy:
-    * Losowanie bez powtórzeń – losowe rozmieszczanie min
-      na planszy bez powielania ich pozycji.
-    * Przeszukiwanie tablic dwuwymiarowych (2D) – obsługa
-      i analiza planszy.
-    * Wyszukiwanie sąsiadów – identyfikacja maksymalnie
-      ośmiu sąsiednich pól i zliczanie znajdujących się
-      na nich min.
-    * Flood Fill – automatyczne odkrywanie pustych obszarów
-      planszy i graniczących z nimi pól liczbowych.
-    * BFS (Breadth-First Search) – iteracyjna realizacja
-      algorytmu Flood Fill z wykorzystaniem kolejki.
-    * Weryfikacja warunków zakończenia gry – wykrywanie
-      zwycięstwa lub przegranej.
+  - Losowanie bez powtórzeń – losowe rozmieszczanie min na planszy bez powielania ich pozycji.
+  - Przeszukiwanie tablic dwuwymiarowych (2D) – obsługa i analiza planszy.
+  - Wyszukiwanie sąsiadów – identyfikacja maksymalnie ośmiu sąsiednich pól i zliczanie znajdujących się na nich min.
+  - Flood Fill – automatyczne odkrywanie pustych obszarów planszy i graniczących z nimi pól liczbowych.
+  - BFS (Breadth-First Search) – iteracyjna realizacja algorytmu Flood Fill z wykorzystaniem kolejki.
+  - Weryfikacja warunków zakończenia gry – wykrywanie zwycięstwa lub przegranej.
 - Kontrola wersji: Git
 - Zarządzanie projektem: GitHub Projects
 
