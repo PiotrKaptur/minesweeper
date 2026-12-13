@@ -109,10 +109,7 @@ game known from the Windows operating system.
 
 Requirements analysis and project planning.
 
-
-
-
------------------------------------------------------
+---
 
 # Saper – wersja polska
 
@@ -136,6 +133,7 @@ znaną z systemu Windows.
 ## 2. Wymagania niefunkcjonalne
 
 ### 2.1. Wydajność (Performance)
+
 - Aplikacja powinna zapewniać płynną rozgrywkę
   niezależnie od wybranego poziomu trudności.
 - Interfejs powinien szybko reagować na działania gracza.
@@ -144,6 +142,7 @@ znaną z systemu Windows.
   lokalnym.
 
 ### 2.2. Niezawodność (Reliability)
+
 - Aplikacja powinna działać stabilnie podczas rozgrywki.
 - Nieprawidłowe działania użytkownika nie powinny
   powodować awarii aplikacji.
@@ -151,6 +150,7 @@ znaną z systemu Windows.
   z serwerem oraz bazą danych.
 
 ### 2.3. Bezpieczeństwo (Security)
+
 - Dane przekazywane do REST API powinny podlegać
   walidacji.
 - Aplikacja powinna być zabezpieczona przed SQL Injection.
@@ -160,12 +160,14 @@ znaną z systemu Windows.
   wynikami rozgrywki poprzez modyfikację żądań API.
 
 ### 2.4. Użyteczność (Usability)
+
 - Interfejs użytkownika powinien być czytelny i intuicyjny.
 - Obsługa gry powinna być zbliżona do klasycznego Sapera.
 - Informacje o stanie rozgrywki powinny być
   przedstawiane w jednoznaczny sposób.
 
 ### 2.5. Łatwość utrzymania kodu (Maintainability)
+
 - Kod powinien być czytelny, modularny i uporządkowany.
 - Implementacja powinna przestrzegać zasad SOLID.
 - Logika biznesowa powinna być oddzielona od interfejsu
@@ -174,6 +176,7 @@ znaną z systemu Windows.
   aplikacji bez konieczności przebudowy całego systemu.
 
 ### 2.6. Testowalność (Testability)
+
 - Logika gry powinna umożliwiać wykonywanie testów
   jednostkowych niezależnie od interfejsu użytkownika
   i bazy danych.

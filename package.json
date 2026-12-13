@@ -1,0 +1,26 @@
+{
+  "name": "minesweeper",
+  "version": "1.0.0",
+  "description": "A web application inspired by the classic Minesweeper\r game known from the Windows operating system.",
+  "keywords": [],
+  "homepage": "https://github.com/PiotrKaptur/minesweeper#readme",
+  "bugs": {
+    "url": "https://github.com/PiotrKaptur/minesweeper/issues"
+  },
+  "license": "ISC",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PiotrKaptur/minesweeper.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0"
+  }
+}
