@@ -15,7 +15,7 @@
   },
   "main": "index.js",
   "scripts": {
-    "lint": "oxlint",
+    "lint": "oxlint --no-error-on-unmatched-pattern",
     "format": "oxfmt",
     "format:check": "oxfmt --check"
   },
